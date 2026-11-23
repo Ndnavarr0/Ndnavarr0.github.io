@@ -16,23 +16,61 @@
     <title>Destinos</title>
 </head>
 <body>
-    <section>
-        <h1>Destinos</h1><div><ol><li><a href="C:/Users/FP/Downloads/Marcas/index.html"></a> inicio</li></ol></div>
-    </section>
-    <section class="galeria">
+    <main>
+        <!-- Miga de pan (Breadcrumb) -->
+        <nav aria-label="Ruta de navegación" class="breadcrumb">
+            <a href="index.html">Inicio</a> &gt; <span>Destinos</span>
+        </nav>
 
-        <div class="tarjeta">
-            <img src="imagenes/Imagen_Shibuya.webp" alt="Ciudad de Tokio">
-            <h3>Tokio</h3>
-            <p>Descubre la ciudad de las luces y la tecnología.</p>
-        </div>
+        <section class="intro-silo">
+            <h2>Explora Japón por regiones y ciudades</h2>
+            <p>Elige tu próximo destino para ver sus barrios imprescindibles, rutas recomendadas y consejos prácticos.</p>
+            
+        </section>
 
-        <div class="tarjeta">
-            <img src="imagenes/Imagen_Kioto.webp" alt="Ciudad de Kioto">
-            <h3>Kioto</h3>
-            <p>Conoce sus templos y calles tradicionales.</p>
-        </div>
+        <section class="galeria">
+            <a href="prefecturas_Tokio.html" class="enlace-tarjeta">
+            <article class="tarjeta">
+                <img src="imagenes/Imagen_Shibuya.webp" alt="Cruce de Shibuya en Tokio">
+                <h3>Tokio</h3>
+                <p>Descubre la ciudad de las luces, los rascacielos y la tecnología.</p>
+                <div class="datos-destino">
+                    <p><strong>Prefectura:</strong> Tokio</p>
+                    <p><strong>Región:</strong> Kantō</p>
+                    <p><strong>Gastronomía:</strong> Sushi Edomae, monjayaki y ramen.</p>
+                    <p><strong>Puntos de interés:</strong> Shibuya, Sensō-ji y santuario Meiji.</p>
+                </div>
+            </article>
+            </a>
 
-</section>
+            <a href="kioto.html" class="enlace-tarjeta">
+            <article class="tarjeta">
+                <img src="imagenes/Imagen_Kioto.webp" alt="Templos y calles tradicionales de Kioto">
+                <h3>Kioto</h3>
+                <p>Conoce sus templos milenarios, santuarios y calles tradicionales.</p>
+                <div class="datos-destino">
+                    <p><strong>Prefectura:</strong> Kioto</p>
+                    <p><strong>Región:</strong> Kansai</p>
+                    <p><strong>Gastronomía:</strong> Yudofu, kaiseki y yatsuhashi.</p>
+                    <p><strong>Puntos de interés:</strong> Fushimi Inari, Kiyomizu-dera y Kinkaku-ji.</p>
+                </div>
+            </article>
+            </a>
+
+            <a href="osaka.html" class="enlace-tarjeta">
+            <article class="tarjeta">
+                <img src="imagenes/Imagen_Osaka.webp" alt="Castillo y ambiente nocturno de Osaka">
+                <h3>Osaka</h3>
+                <p>La capital gastronómica de Japón, llena de vida y excursiones cercanas.</p>
+                <div class="datos-destino">
+                    <p><strong>Prefectura:</strong> Osaka</p>
+                    <p><strong>Región:</strong> Kansai</p>
+                    <p><strong>Gastronomía:</strong> Takoyaki, okonomiyaki y kushikatsu.</p>
+                    <p><strong>Puntos de interés:</strong> Castillo de Osaka, Dōtonbori y Umeda Sky Building.</p>
+                </div>
+            </article>
+            </a>
+        </section>
+    </main>
 </body>
 </html>

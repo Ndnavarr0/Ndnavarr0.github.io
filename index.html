@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tabi viajes</title>
     <!-- <p>Otras ideas Tabi, Nippo, Michi, koko, Nami, Yoru</p> -->
-    <meta name="descriptopn" content="la guía mas recomendada para tu viaje a Japón dependiendo de la experiencia que desees tener. ">
+    <meta name="description" content="la guía mas recomendada para tu viaje a Japón dependiendo de la experiencia que desees tener. ">
     <!-- <p>las keywords ya no sirven para nada</p> -->
     <meta name="keywords" content="viaje, Japón, experiencia, inolvidable,">
     <meta name="robots" content="index, follow">
@@ -27,39 +27,116 @@
 </head>
 <body>
     <header>
-        <h1 id="inicio">Tu viaje soñado por elpaís Nippon</h1>
+        <h1 id="inicio">Tabi Viajes</h1>
+    <nav aria-label="Navegación principal">
+        <ul class="nav-lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#consejos">Consejos</a></li>
+            <li><a href="Destinos.html">Destinos</a></li>
+            <li><a href="prefecturas_Tokio.html">Tokio</a></li>
+        </ul>
+    </nav>
         
     <!-- <p>control k/control u para comentar</p> -->
     </header>
-    <main>
-        <section>
-            <div class="imagen_inicio">
-            <ol>
-             <li><a href="#inicio">inicio</a></li> <li id="consejos"><a href="">consejos</a></li><li><a href="Destinos.html"> destinos</a></li><li><a href=""> itinerarios</a></li>
-            </ol>
-            <img class="menu" src="imagenes/TokioJaponPFB-990x630.webp" alt="la torre de tokyo junto con algunos edificios">
-            </div>
-            <h2>Consejos</h2>
-            <p>1. Pasaporte en vigor</p>
-            El pasaporte español es válido para viajes inferiores a 90 días sin visado. <img src="imagenes/quinto-pasaporte-mas-valioso.png" alt="imagen de un pasaporte español" width="150" loading="lazy">
-            
-            <p>2. Billetes de vuelta</p>
-                Es obligatoro disponer de una prueba de salida o billete de avión.
-            
-            <p>3. Visita "Japan web"</p>
-                Recomendamos encarecidamente registrarse en la plataforma oficial Visit Japan Web antes de viajar para obtener los códigos QR que facilitan y aceleran los trámites de aduanas y control de inmigración.
-            
-            <p>4. Internet</p>
-                Compra una eSIM o una tarjeta SIM de datos para tener conexión móvil desde el primer momento.
+    <main class="inicio-main">
+     
+<main class="inicio-main">
 
-       </section>
+    <!-- Portada principal -->
+    <section class="inicio-hero">
+        <img src="imagenes/TokioJaponPFB-990x630.webp"
+             alt="Panorámica de Tokio con la Torre de Tokio"
+             class="inicio-hero-imagen">
+
+        <div class="inicio-hero-contenido">
+            <p class="inicio-etiqueta">タビ旅行 · TABI VIAJES</p>
+            <h2>Japón te está esperando</h2>
+            <p>
+                Descubre un país donde la tradición y la modernidad
+                se encuentran. Prepara tu viaje y encuentra tu
+                próximo destino.
+            </p>
+
+            <div class="inicio-botones">
+                <a href="Destinos.html" class="boton-inicio">Explorar destinos</a>
+                <a href="#consejos" class="boton-secundario">Preparar mi viaje</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presentación -->
+    <section class="inicio-presentacion">
+        <p class="inicio-etiqueta">COMIENZA TU AVENTURA</p>
+        <h2>Tu viaje a Japón empieza aquí</h2>
+        <p>
+            Explora sus ciudades, descubre su gastronomía y conoce
+            las costumbres de un país lleno de contrastes.
+            En Tabi Viajes encontrarás inspiración para organizar
+            una experiencia inolvidable.
+        </p>
+    </section>
+
+    <!-- Consejos para viajar -->
+    <section class="consejos" id="consejos">
+        <div class="consejos-cabecera">
+            <p class="inicio-etiqueta">ANTES DE HACER LAS MALETAS</p>
+            <h2>Consejos para tu viaje</h2>
+            <p>Cuatro aspectos importantes que conviene preparar antes de viajar a Japón.</p>
+        </div>
+
+        <div class="consejos-grid">
+
+            <article class="consejo-tarjeta">
+                <span class="consejo-numero">01</span>
+                <h3>Pasaporte en vigor</h3>
+                <p>
+                    El pasaporte español es válido para viajes inferiores
+                    a 90 días sin visado.
+                </p>
+                <img src="imagenes/quinto-pasaporte-mas-valioso.png"
+                     alt="Pasaporte español"
+                     loading="lazy">
+            </article>
+
+            <article class="consejo-tarjeta">
+                <span class="consejo-numero">02</span>
+                <h3>Billetes de vuelta</h3>
+                <p>
+                    Es obligatorio disponer de una prueba de salida
+                    o billete de avión.
+                </p>
+            </article>
+
+            <article class="consejo-tarjeta">
+                <span class="consejo-numero">03</span>
+                <h3>Visit Japan Web</h3>
+                <p>
+                    Recomendamos registrarse en la plataforma oficial
+                    Visit Japan Web antes de viajar para obtener los
+                    códigos QR que facilitan los trámites de aduanas
+                    y control de inmigración.
+                </p>
+            </article>
+
+            <article class="consejo-tarjeta">
+                <span class="consejo-numero">04</span>
+                <h3>Internet</h3>
+                <p>
+                    Compra una eSIM o una tarjeta SIM de datos para
+                    tener conexión móvil desde el primer momento.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
     </main>
     <footer>&copy; Diego Martín </footer>
     <div id="redes_sociales1">
-        <p id="redes_sociales"> Compartir:<a href="https://www.linkedin.com/sharing/share-offsite/?url=https:ndravarr0.github.io"><img src="imagenes/logo_linkedin.webp" alt="logo de linkedin"></a></p>
-        <p id="redes_sociales"><a href="https://www.facebook.com/dialog/share?display=popup&app_id=94039431626&href=https://ndnavarr0.github.io">
-        <img src="imagenes/logo_facebook.jpg" alt="logo de facebook"></a></p>
-        <p id="redes_sociales"><a href="https://x.com/intent/post?url=https://ndnavarr0.github.io"><img src="imagenes/logo_x.webp" alt="logo de x"></a></p>
+         <p id="redes_sociales"> Compartir:<a href="https://www.linkedin.com/sharing/share-offsite/?url=https:ndravarr0.github.io"><img src="imagenes/logo_linkedin.webp" alt="logo de linkedin"></a><a href="https://www.facebook.com/dialog/share?display=popup&app_id=94039431626&href=https://ndnavarr0.github.io"><img src="imagenes/logo_facebook.jpg" alt="logo de facebook"></a><a href="https://x.com/intent/post?url=https://ndnavarr0.github.io"><img src="imagenes/logo_x.webp" alt="logo de x"></a></p>
     </div>
 </body>
 </html>

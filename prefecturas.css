@@ -1,0 +1,321 @@
+/* ==========================
+   ESTILO EXCLUSIVO DE TOKIO
+   ========================== */
+
+.pagina-tokio {
+    --tokio-fondo: #171923;
+    --tokio-panel: #292D3E;
+    --tokio-acento: #E83E68;
+    --tokio-texto: #F4F1ED;
+    --tokio-secundario: #B9B9C5;
+
+    background-color: var(--tokio-fondo);
+    color: var(--tokio-texto);
+}
+
+/* Presentación principal */
+
+.pagina-tokio .tokio-hero {
+    text-align: center;
+    padding: 90px 20px;
+    background:
+        linear-gradient(rgba(23,25,35,0.82), rgba(23,25,35,0.92)),
+        url("imagenes/Imagen_Shibuya.webp") center/cover;
+}
+
+.pagina-tokio .tokio-etiqueta {
+    color: var(--tokio-acento);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.pagina-tokio .tokio-hero h1 {
+    color: var(--tokio-texto);
+    background: transparent;
+    font-size: clamp(34px, 6vw, 58px);
+    margin: 20px 0;
+}
+
+.pagina-tokio .tokio-hero > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--tokio-secundario);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Resumen de Tokio */
+
+.pagina-tokio .tokio-resumen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.pagina-tokio .tokio-resumen div {
+    background-color: var(--tokio-panel);
+    padding: 22px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.pagina-tokio .tokio-resumen span {
+    display: block;
+    color: var(--tokio-acento);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.pagina-tokio .tokio-resumen strong {
+    color: var(--tokio-texto);
+}
+
+/* Introducción */
+
+.pagina-tokio .tokio-introduccion {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.pagina-tokio .tokio-introduccion h2 {
+    color: var(--tokio-acento);
+    font-size: 30px;
+}
+
+.pagina-tokio .tokio-introduccion p {
+    color: var(--tokio-secundario);
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 650px) {
+    .pagina-tokio .tokio-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-tokio .tokio-hero {
+        padding: 65px 20px;
+    }
+}
+
+/* =================================
+   DISEÑO EDITORIAL DE TOKIO
+   ================================= */
+
+.pagina-tokio .tokio-seccion {
+    max-width: 1100px;
+    margin: 75px auto;
+    padding: 0 25px;
+}
+
+.pagina-tokio .tokio-seccion > h2 {
+    color: var(--tokio-acento);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.pagina-tokio .tokio-descripcion {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    color: var(--tokio-secundario);
+    text-align: center;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* BARRIOS */
+
+.pagina-tokio .tokio-barrio,
+.pagina-tokio .tokio-lugar {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    margin: 55px 0;
+}
+
+.pagina-tokio .tokio-barrio img,
+.pagina-tokio .tokio-lugar img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.pagina-tokio .tokio-barrio-texto,
+.pagina-tokio .tokio-lugar > div {
+    padding: 15px;
+}
+
+.pagina-tokio .tokio-barrio-texto span,
+.pagina-tokio .tokio-lugar span,
+.pagina-tokio .tokio-plato span {
+    color: var(--tokio-acento);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pagina-tokio .tokio-barrio-texto h3,
+.pagina-tokio .tokio-lugar h3 {
+    color: var(--tokio-texto);
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.pagina-tokio .tokio-barrio-texto p,
+.pagina-tokio .tokio-lugar p {
+    color: var(--tokio-secundario);
+    line-height: 1.8;
+}
+
+.pagina-tokio .tokio-invertido img,
+.pagina-tokio .tokio-lugar-invertido img {
+    order: 2;
+}
+
+/* BARRIOS Y LUGARES SECUNDARIOS */
+
+.pagina-tokio .tokio-barrios-secundarios,
+.pagina-tokio .tokio-lugares-extra {
+    background: var(--tokio-panel);
+    padding: 25px 35px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.pagina-tokio .tokio-barrios-secundarios h3,
+.pagina-tokio .tokio-lugares-extra h3 {
+    color: var(--tokio-acento);
+    margin-top: 0;
+}
+
+.pagina-tokio .tokio-barrios-secundarios ul,
+.pagina-tokio .tokio-lugares-extra ul {
+    color: var(--tokio-secundario);
+    line-height: 2;
+    padding-left: 22px;
+}
+
+.pagina-tokio .tokio-barrios-secundarios strong,
+.pagina-tokio .tokio-lugares-extra strong {
+    color: var(--tokio-texto);
+}
+
+/* GASTRONOMÍA */
+
+.pagina-tokio .tokio-comida {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.pagina-tokio .tokio-plato {
+    overflow: hidden;
+    background: var(--tokio-panel);
+    border-radius: 14px;
+}
+
+.pagina-tokio .tokio-plato img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.pagina-tokio .tokio-plato > div {
+    padding: 22px;
+}
+
+.pagina-tokio .tokio-plato h3 {
+    color: var(--tokio-texto);
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.pagina-tokio .tokio-plato p {
+    color: var(--tokio-secundario);
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* EXPERIENCIAS */
+
+.pagina-tokio .tokio-experiencias {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.pagina-tokio .tokio-experiencias article {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 22px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.pagina-tokio .tokio-experiencias article > span {
+    color: var(--tokio-acento);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.pagina-tokio .tokio-experiencias h3 {
+    color: var(--tokio-texto);
+    margin: 0 0 8px;
+}
+
+.pagina-tokio .tokio-experiencias p {
+    color: var(--tokio-secundario);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .pagina-tokio .tokio-barrio,
+    .pagina-tokio .tokio-lugar {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 40px 0;
+    }
+
+    .pagina-tokio .tokio-invertido img,
+    .pagina-tokio .tokio-lugar-invertido img {
+        order: 0;
+    }
+
+    .pagina-tokio .tokio-barrio img,
+    .pagina-tokio .tokio-lugar img {
+        height: 240px;
+    }
+
+    .pagina-tokio .tokio-comida {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-tokio .tokio-seccion {
+        margin: 50px auto;
+    }
+
+    .pagina-tokio .tokio-seccion > h2 {
+        font-size: 27px;
+    }
+
+    .pagina-tokio .tokio-barrios-secundarios,
+    .pagina-tokio .tokio-lugares-extra {
+        padding: 22px;
+    }
+}

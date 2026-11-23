@@ -6,14 +6,50 @@
     --color-quinto:#4A2633;
     --color-sexto:#A52A2A;
 }
+.nav-lista {
+  list-style: none;
+  margin: 0;
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.nav-lista li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-lista a {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 18px;
+  text-decoration: none;
+  color: var(--color-primario);
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-lista a:hover,
+.nav-lista a:focus-visible {
+  background-color: var(--color-terciario);
+  color: var(--color-quinto);
+}
+head{
+    color: var(--color-quinto);
+}
 body{
     margin: 0 auto;
     background-color: var(--color-cuarto);
+    color: var(--color-quinto);
 }
 h1{
+    margin: 0 auto;
     color:var(--color-primario);
  font-size:30px;
  background-color:var(--color-terciario)
+
 }
 .imagen_inicio{
     background-image:url(imagenes/TokioJaponPFB-990x630.webp) ;
@@ -35,7 +71,7 @@ li{
 a{
     color: var(--color-primario);
 }
-#redes_sociales1{
+#redes_sociales{
     width: 20px;
 }
 footer{
@@ -47,6 +83,26 @@ li:hover{
     background-color:#F4B6C2;
 }
 /* Empieza destinos */
+/* Información adicional de los destinos */
+
+.datos-destino {
+    background-color: #FFF0F3;
+    border-top: 1px solid var(--color-terciario);
+    padding: 10px;
+    text-align: left;
+}
+
+.tarjeta .datos-destino p {
+    color: var(--color-quinto);
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 5px 8px;
+    margin: 0;
+}
+
+.datos-destino strong {
+    color: var(--color-primario);
+}
 .galeria {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -101,5 +157,260 @@ li:hover{
 @media (max-width: 600px) {
     .galeria {
         grid-template-columns: 1fr;
+    }
+}
+
+/* ===== PÁGINA PRINCIPAL ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-cuarto);
+    text-align: center;
+    padding-top: 20px;
+    border-bottom: 1px solid var(--color-terciario);
+}
+
+header h1 {
+    background: none;
+    font-size: 36px;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+
+.nav-lista {
+    background-color: white;
+    border-top: 1px solid var(--color-terciario);
+    border-bottom: 1px solid var(--color-terciario);
+}
+
+.nav-lista li {
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-lista a {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* PORTADA */
+
+.inicio-main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+.inicio-hero {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: #29202a;
+}
+
+.inicio-hero-imagen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+    opacity: 0.65;
+}
+
+.inicio-hero-contenido {
+    position: relative;
+    max-width: 600px;
+    padding: 55px;
+    color: white;
+}
+
+.inicio-etiqueta {
+    color: var(--color-secundario);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.inicio-hero h2 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin: 15px 0;
+    color: white;
+}
+
+.inicio-hero-contenido > p:not(.inicio-etiqueta) {
+    font-size: 18px;
+}
+
+.inicio-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.boton-inicio,
+.boton-secundario {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.boton-inicio {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+.boton-secundario {
+    border: 1px solid white;
+    color: white;
+}
+
+.boton-inicio:hover,
+.boton-secundario:hover {
+    transform: translateY(-3px);
+}
+
+/* PRESENTACIÓN */
+
+.inicio-presentacion {
+    max-width: 750px;
+    margin: 75px auto;
+    text-align: center;
+}
+
+.inicio-presentacion h2,
+.consejos h2 {
+    color: var(--color-quinto);
+    font-size: 32px;
+    margin: 8px 0 15px;
+}
+
+.inicio-presentacion > p:last-child {
+    font-size: 17px;
+    color: #70535d;
+}
+
+/* CONSEJOS */
+
+.consejos {
+    padding: 45px 0;
+    scroll-margin-top: 25px;
+}
+
+.consejos-cabecera {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.consejos-cabecera > p:last-child {
+    color: #70535d;
+}
+
+.consejos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.consejo-tarjeta {
+    position: relative;
+    background-color: white;
+    border: 1px solid var(--color-terciario);
+    border-radius: 14px;
+    padding: 28px;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.consejo-tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(74, 38, 51, 0.12);
+}
+
+.consejo-numero {
+    color: var(--color-secundario);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.consejo-tarjeta h3 {
+    color: var(--color-primario);
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.consejo-tarjeta p {
+    color: var(--color-quinto);
+    line-height: 1.7;
+}
+
+.consejo-tarjeta img {
+    display: block;
+    max-width: 130px;
+    height: auto;
+    margin: 20px auto 0;
+}
+
+/* REDES SOCIALES Y PIE */
+
+footer {
+    padding: 20px;
+    margin-top: 40px;
+}
+
+#redes_sociales {
+    width: auto;
+    text-align: center;
+}
+
+#redes_sociales img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    margin: 0 8px;
+    vertical-align: middle;
+}
+
+/* MÓVILES */
+
+@media (max-width: 650px) {
+    .inicio-main {
+        padding: 12px;
+    }
+
+    .inicio-hero {
+        min-height: 500px;
+    }
+
+    .inicio-hero-contenido {
+        padding: 25px;
+    }
+
+    .inicio-hero h2 {
+        font-size: 36px;
+    }
+
+    .consejos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-presentacion {
+        margin: 50px auto;
+    }
+
+    .inicio-presentacion h2,
+    .consejos h2 {
+        font-size: 27px;
     }
 }
