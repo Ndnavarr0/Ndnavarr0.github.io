@@ -414,3 +414,347 @@ footer {
         font-size: 27px;
     }
 }
+
+
+
+
+
+/* =================================
+   PÁGINA DE CONTACTO
+   ================================= */
+
+.pagina-contacto {
+    margin: 0;
+    background-color: var(--color-cuarto);
+    color: var(--color-quinto);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagina-contacto * {
+    box-sizing: border-box;
+}
+
+/* Presentación */
+
+.contacto-presentacion {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 65px 25px 40px;
+    text-align: center;
+}
+
+.contacto-presentacion span {
+    color: var(--color-primario);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contacto-presentacion h1 {
+    background: transparent;
+    color: var(--color-quinto);
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.contacto-presentacion p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Distribución principal */
+
+.contacto-contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 60px;
+
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 30px 25px 80px;
+}
+
+.contacto-contenedor h2 {
+    color: var(--color-primario);
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Información de contacto */
+
+.contacto-informacion article {
+    padding: 5px 0 5px 20px;
+    border-left: 3px solid var(--color-terciario);
+    margin-bottom: 25px;
+}
+
+.contacto-informacion h3 {
+    color: var(--color-quinto);
+    font-size: 20px;
+    margin: 0 0 8px;
+}
+
+.contacto-informacion p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.contacto-informacion img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+/* Formulario */
+
+.contacto-formulario {
+    background-color: white;
+    padding: 35px;
+    border: 1px solid var(--color-terciario);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(74, 38, 51, 0.07);
+}
+
+.contacto-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.contacto-campo label {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--color-quinto);
+}
+
+.contacto-campo input,
+.contacto-campo select,
+.contacto-campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DCC8CE;
+    border-radius: 7px;
+    background-color: var(--color-cuarto);
+    color: var(--color-quinto);
+    font-family: inherit;
+    font-size: 15px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contacto-campo input:focus,
+.contacto-campo select:focus,
+.contacto-campo textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.10);
+}
+
+.contacto-campo textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Aviso del formulario */
+
+.contacto-aviso {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-quinto);
+}
+
+/* Botón de envío */
+
+.contacto-formulario button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+
+    background-color: var(--color-primario);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.3s;
+}
+
+.contacto-formulario button:hover:not(:disabled) {
+    background-color: var(--color-quinto);
+}
+
+.contacto-formulario button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 20px 20px 50px;
+    }
+
+    .contacto-formulario {
+        padding: 25px;
+    }
+
+    .contacto-presentacion {
+        padding: 40px 20px 25px;
+    }
+
+    .contacto-informacion img {
+        height: 200px;
+    }
+}
+
+
+
+
+/* =================================
+   AMPLIACIÓN DE CONSEJOS
+   ================================= */
+
+.consejo-destacado {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: #FCE7EC;
+    border-left: 5px solid var(--color-primario);
+    border-radius: 12px;
+}
+
+.consejo-etiqueta {
+    color: var(--color-primario);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.consejo-destacado h3 {
+    color: var(--color-primario);
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.consejo-destacado h4 {
+    font-size: 20px;
+    color: var(--color-quinto);
+}
+
+.consejo-destacado p,
+.consejo-extra p,
+.aplicaciones-japon p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--color-quinto);
+}
+
+.consejo-destacado ol {
+    padding-left: 25px;
+}
+
+.consejo-destacado ol li {
+    display: list-item;
+    width: auto;
+    margin: 12px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+.consejo-enlace {
+    display: inline-block;
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.consejo-enlace:hover {
+    background-color: var(--color-quinto);
+}
+
+/* Consejos adicionales */
+
+.consejo-extra {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    border-bottom: 1px solid var(--color-terciario);
+}
+
+.consejo-extra h3 {
+    color: var(--color-primario);
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+/* Aplicaciones útiles */
+
+.aplicaciones-japon {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: #FCE7EC;
+    border-radius: 12px;
+}
+
+.aplicaciones-japon h2 {
+    color: var(--color-primario);
+    text-align: center;
+}
+
+.aplicacion {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--color-terciario);
+}
+
+.aplicacion:last-child {
+    border-bottom: none;
+}
+
+.aplicacion h3 {
+    color: var(--color-primario);
+    margin-bottom: 8px;
+}
+
+.aplicacion a {
+    color: var(--color-primario);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.aplicacion a:hover {
+    text-decoration: underline;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+    .consejo-destacado,
+    .aplicaciones-japon {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .consejo-destacado h3 {
+        font-size: 23px;
+    }
+}

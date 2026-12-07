@@ -1,0 +1,134 @@
+.cabecera-sitio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: #FFF7F5;
+    border-bottom: 2px solid #F4B6C2;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #4A2633;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.marca img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.cabecera-sitio .menu-principal {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cabecera-sitio .menu-principal li {
+    margin: 0;
+    padding: 0;
+    width: auto;
+    font-size: 17px;
+}
+
+.menu-principal a {
+    color: #4A2633;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu-principal a:hover {
+    color: #C2185B;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+
+@media (max-width: 768px) {
+    .cabecera-sitio {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cabecera-sitio .menu-principal {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+}
+
+
+/* Cabecera exclusiva de Tokio */
+
+.pagina-tokio .cabecera-sitio {
+    background-color: var(--tokio-fondo);
+    border-bottom: 2px solid var(--tokio-acento);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+.pagina-tokio .marca {
+    color: var(--tokio-texto);
+}
+
+.pagina-tokio .menu-principal a {
+    color: var(--tokio-texto);
+}
+
+.pagina-tokio .menu-principal a:hover {
+    color: var(--tokio-acento);
+}
+
+
+
+
+/* Cabecera de Kioto */
+
+.pagina-kioto .cabecera-sitio {
+    border-bottom: 2px solid var(--kioto-acento);
+}
+
+.pagina-kioto .menu-principal a:hover {
+    color: var(--kioto-acento);
+}
+
+.pagina-kioto .menu-principal a[aria-current="page"] {
+    color: var(--kioto-acento);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+
+
+/* Cabecera de Osaka */
+
+.pagina-osaka .cabecera-sitio {
+    border-bottom: 2px solid var(--osaka-acento);
+}
+
+.pagina-osaka .menu-principal a:hover {
+    color: var(--osaka-secundario);
+}
+
+.pagina-osaka .menu-principal a[aria-current="page"] {
+    color: var(--osaka-secundario);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+
+
+.pagina-contacto .menu-principal a[aria-current="page"] {
+    color: #C2185B;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}

@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Tabi Viajes</title>
+
+    <meta name="description" content="Contacta con Tabi Viajes para resolver tus dudas sobre Japón, compartir sugerencias o ayudarnos a mejorar nuestra guía de viajes.">
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="cabecera.css">
+
+    <link rel="icon" type="image/png" href="favicon-32x32.png">
+</head>
+
+<body class="pagina-contacto">
+
+    <header class="cabecera-sitio">
+
+        <a href="index.html" class="marca">
+            <img src="favicon-32x32.png" alt="Logo Tabi Viajes">
+            <span>Tabi Viajes</span>
+        </a>
+
+        <nav aria-label="Navegación principal">
+            <ul class="menu-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#consejos">Consejos</a></li>
+                <li><a href="Destinos.html">Destinos</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+
+        <section class="contacto-presentacion">
+
+            <span>ESTAMOS PARA AYUDARTE</span>
+
+            <h1>¿Hablamos de Japón?</h1>
+
+            <p>
+                Cada gran viaje comienza con una pregunta.
+                Si tienes alguna duda, sugerencia o simplemente
+                quieres compartir tu experiencia, estaremos
+                encantados de escucharte.
+            </p>
+
+        </section>
+
+        <section class="contacto-contenedor">
+
+            <!-- INFORMACIÓN -->
+
+            <div class="contacto-informacion">
+
+                <h2>Ponte en contacto</h2>
+
+                <article>
+                    <h3>Dudas sobre destinos</h3>
+                    <p>
+                        ¿No sabes qué prefectura visitar o necesitas
+                        información para organizar tu viaje a Japón?
+                        Cuéntanos tus dudas.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Sugerencias y recomendaciones</h3>
+                    <p>
+                        Queremos que Tabi Viajes sea una guía cada
+                        vez más completa. Tus ideas pueden ayudarnos
+                        a mejorar nuestro contenido.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Errores en la página</h3>
+                    <p>
+                        Si encuentras información incorrecta,
+                        enlaces que no funcionan o algún problema
+                        visual, puedes comunicárnoslo.
+                    </p>
+                </article>
+
+                <img src="imagenes/contacto-japon.webp"
+                     alt="Paisaje tradicional japonés con cerezos en flor"
+                     loading="lazy">
+
+            </div>
+
+            <!-- FORMULARIO -->
+
+            <form class="contacto-formulario" method="POST">
+
+                <h2>Envíanos un mensaje</h2>
+
+                <div class="contacto-campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text"
+                           id="nombre"
+                           name="nombre"
+                           placeholder="Tu nombre"
+                           autocomplete="name"
+                           required>
+                </div>
+
+                <div class="contacto-campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email"
+                           id="correo"
+                           name="correo"
+                           placeholder="ejemplo@correo.com"
+                           autocomplete="email"
+                           required>
+                </div>
+
+                <div class="contacto-campo">
+                    <label for="asunto">Asunto</label>
+
+                    <select id="asunto" name="asunto" required>
+
+                        <option value="" disabled selected>
+                            Selecciona un motivo
+                        </option>
+
+                        <option value="destinos">
+                            Dudas sobre destinos
+                        </option>
+
+                        <option value="viaje">
+                            Organización del viaje
+                        </option>
+
+                        <option value="sugerencia">
+                            Sugerencias
+                        </option>
+
+                        <option value="error">
+                            Informar de un error
+                        </option>
+
+                        <option value="otros">
+                            Otros motivos
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="contacto-campo">
+                    <label for="mensaje">Mensaje</label>
+
+                    <textarea id="mensaje"
+                              name="mensaje"
+                              rows="6"
+                              placeholder="¿En qué podemos ayudarte?"
+                              required></textarea>
+                </div>
+
+                <p class="contacto-aviso">
+                    El formulario todavía no está habilitado
+                    para recibir mensajes.
+                </p>
+
+                <button type="submit" disabled>
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; Tabi Viajes
+    </footer>
+
+</body>
+</html>
